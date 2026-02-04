@@ -5,6 +5,8 @@ body {
     align-items: center;
     height: 100vh;
     font-family: 'Arial', sans-serif;
+    margin: 0;
+    overflow: hidden;
 }
 .container { text-align: center; }
 .card {
