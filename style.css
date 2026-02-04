@@ -28,3 +28,31 @@ button {
     background-color: #eee;
     position: absolute;
 }
+.hearts-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; /* Para que no estorben al hacer clic */
+    z-index: -1; /* Para que estén detrás del cuadro blanco */
+}
+
+.heart-animation {
+    position: absolute;
+    color: #ff4d94;
+    font-size: 20px;
+    user-select: none;
+    animation: float 4s linear forwards;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(100vh) scale(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-10vh) scale(1.5);
+        opacity: 0; /* Desaparecen al llegar arriba */
+    }
+}
